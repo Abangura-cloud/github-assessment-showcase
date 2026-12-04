@@ -12,3 +12,25 @@ A structured reference repository demonstrating end-to-end GitHub engineering wo
 - **Issue-to-Release Traceability:** Issues linked via closing keywords (`Closes #1`), merged through reviewed PRs, and packaged into semantic releases.
 
 ## Project Structure
+```text
+├── .github/
+│   ├── ISSUE_TEMPLATE/bug_report.md
+│   ├── workflows/ci.yml
+│   ├── CODEOWNERS
+│   ├── dependabot.yml
+│   └── pull_request_template.md
+├── src/
+│   └── calculator.py
+├── tests/
+│   └── test_calculator.py
+├── LICENSE
+└── README.md
+```
+
+## Local Setup & Testing
+```bash
+git clone https://github.com
+cd github-assessment-showcase
+pip install pytest
+python -m pytest
+```
